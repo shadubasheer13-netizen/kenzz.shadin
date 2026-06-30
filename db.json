@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "shadin",
+      "email": "shadusir@gmail.com",
+      "password": "123shadusir123",
+      "isAdmin": true,
+      "allow": true,
+      "active": true
+    },
+    {
+      "name": "hijazi",
+      "email": "h@gmail.com",
+      "password": "hijazi",
+      "allow": true,
+      "id": "lIZBjJkb8bw",
+      "active": true
+    },
+    {
+      "name": "adil",
+      "email": "a@gmail.com",
+      "password": "adil",
+      "allow": true,
+      "id": "MJYnQbO8UG8",
+      "active": true
+    },
+    {
+      "name": "ajsal",
+      "email": "a@gmail.com",
+      "password": "ajsal",
+      "allow": true,
+      "id": "IqBw4zV5HMk",
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "3",
+      "name": "",
+      "image": "https://images.unsplash.com/photo-1709258228137-19a8c193be39?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": "",
+      "gender": "men",
+      "category": "Sports",
+      "description": "High-top basketball shoes with ankle support and superior grip for indoor and outdoor courts.",
+      "active": true
+    },
+    {
+      "id": "5",
+      "name": "CHELSEA Leather Loafers",
+      "image": "https://images.unsplash.com/photo-1603191659812-ee978eeeef76?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "price": 2899,
+      "gender": "men",
+      "category": "Formal",
+      "description": "Elegant leather loafers perfect for office wear and formal occasions.",
+      "active": true
+    },
+    {
+      "id": "6",
+      "name": "Nike Air Zoom",
+      "price": 5999,
+      "gender": "Men",
+      "category": "Running",
+      "description": "Lightweight running shoe with responsive cushioning.",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "active": true
+    },
+    {
+      "id": "7",
+      "name": "Adidas Ultraboost",
+      "price": 7499,
+      "gender": "Women",
+      "category": "Sports",
+      "description": "Comfortable sports shoe designed for all-day wear.",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+      "active": true
+    },
+    {
+      "id": "9",
+      "name": "FILA New Balance 574",
+      "price": 6899,
+      "gender": "Women",
+      "category": "Outdoor",
+      "description": "Durable outdoor shoe built for rough terrain.",
+      "image": "https://images.unsplash.com/photo-1567709816966-a1f1d1af8a3f?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "active": true
+    },
+    {
+      "id": "10",
+      "name": "Reebok Runner X",
+      "price": 5299,
+      "gender": "Men",
+      "category": "Running",
+      "description": "Breathable running shoe with extra ankle support.",
+      "image": "https://images.unsplash.com/photo-1580977251970-221b2fa3f554?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "active": true
+    },
+    {
+      "id": "11",
+      "name": "Converse Classic",
+      "price": 3999,
+      "gender": "Women",
+      "category": "Casual",
+      "description": "Classic everyday sneaker with timeless style.",
+      "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d",
+      "active": true
+    },
+    {
+      "id": "12",
+      "name": "Vans Old Skool",
+      "price": 4799,
+      "gender": "Men",
+      "category": "Casual",
+      "description": "Skater-inspired casual shoe with premium comfort.",
+      "image": "https://images.unsplash.com/photo-1574946176568-b0baa3c91466?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "active": true
+    },
+    {
+      "id": "13",
+      "name": "Skechers Flex Run",
+      "price": 5599,
+      "gender": "Women",
+      "category": "Sports",
+      "description": "Flexible sports shoe ideal for workouts and jogging.",
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2",
+      "active": true
+    },
+    {
+      "id": "14",
+      "name": "Asics Gel Pulse",
+      "price": 8199,
+      "gender": "Men",
+      "category": "Running",
+      "description": "Premium running shoe with advanced gel cushioning.",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+      "active": true
+    },
+    {
+      "id": "15",
+      "name": "Clarks Formal Pro",
+      "price": 6499,
+      "gender": "Women",
+      "category": "Formal",
+      "description": "Elegant formal shoe perfect for office and events.",
+      "image": "https://images.unsplash.com/photo-1668069226492-508742b03147?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "active": true
+    },
+    {
+      "name": "DOCKMARK styles",
+      "price": 5999,
+      "category": "Formal",
+      "gender": "men",
+      "description": "light weight leather boots good with dhotis and white dress",
+      "image": "https://docandmark.com/cdn/shop/files/slide_web.jpg_2.jpg?v=1775650034&width=1600",
+      "active": true,
+      "id": "lQ1MWACtxnw"
+    }
+  ],
+  "cart": [],
+  "orders": [
+    {
+      "orderId": 1779113610967,
+      "ID": "1",
+      "user": "shadin",
+      "items": [
+        {
+          "id": "9",
+          "name": "FILA New Balance 574",
+          "price": 6899,
+          "gender": "Women",
+          "category": "outdoor",
+          "description": "Durable outdoor shoe built for rough terrain.",
+          "image": "https://images.unsplash.com/photo-1567709816966-a1f1d1af8a3f?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "active": true,
+          "quantity": 1
+        }
+      ],
+      "date": "5/18/2026",
+      "totalprice": 6899,
+      "id": "kXh7GXmk9eg"
+    },
+    {
+      "orderId": 1779116657392,
+      "ID": "lIZBjJkb8bw",
+      "user": "hijazi",
+      "items": [
+        {
+          "id": "5",
+          "name": "CHELSEA Leather Loafers",
+          "image": "https://images.unsplash.com/photo-1603191659812-ee978eeeef76?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "price": 2899,
+          "gender": "men",
+          "category": "Formal",
+          "description": "Elegant leather loafers perfect for office wear and formal occasions.",
+          "active": true,
+          "quantity": 1
+        }
+      ],
+      "date": "5/18/2026",
+      "totalprice": 2899,
+      "id": "82xTJNCpSxI"
+    },
+    {
+      "orderId": 1779294673300,
+      "ID": "lIZBjJkb8bw",
+      "user": "hijazi",
+      "items": [
+        {
+          "name": "DOCKMARK styles",
+          "price": "5999",
+          "category": "Formal",
+          "gender": "men",
+          "description": "light weight leather boots good with dhotis and white dress",
+          "image": "https://docandmark.com/cdn/shop/files/slide_web.jpg_2.jpg?v=1775650034&width=1600",
+          "active": true,
+          "id": "lQ1MWACtxnw",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "addidas basketball shoe",
+          "image": "https://images.unsplash.com/photo-1709258228137-19a8c193be39?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "price": "12",
+          "gender": "men",
+          "category": "Sports",
+          "description": "High-top basketball shoes with ankle support and superior grip for indoor and outdoor courts.",
+          "active": true,
+          "quantity": 1
+        }
+      ],
+      "date": "5/20/2026",
+      "totalprice": 6011,
+      "id": "1fxdiZs4vjc"
+    },
+    {
+      "orderId": 1779295276143,
+      "ID": "lIZBjJkb8bw",
+      "user": "hijazi",
+      "items": [
+        {
+          "id": "3",
+          "name": "addidas basketball shoe",
+          "image": "https://images.unsplash.com/photo-1709258228137-19a8c193be39?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "price": "12",
+          "gender": "men",
+          "category": "Sports",
+          "description": "High-top basketball shoes with ankle support and superior grip for indoor and outdoor courts.",
+          "active": true,
+          "quantity": 1
+        }
+      ],
+      "date": "5/20/2026",
+      "totalprice": 12,
+      "id": "r8skK8PxSHE"
+    },
+    {
+      "orderId": 1779376994790,
+      "ID": "IqBw4zV5HMk",
+      "user": "ajsal",
+      "items": [
+        {
+          "id": "3",
+          "name": "ADDIDAS Basketball Shoes",
+          "image": "https://images.unsplash.com/photo-1709258228137-19a8c193be39?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "price": 3299,
+          "gender": "men",
+          "category": "Sports",
+          "description": "High-top basketball shoes with ankle support and superior grip for indoor and outdoor courts.",
+          "quantity": 1
+        },
+        {
+          "id": "9",
+          "name": "FILA New Balance 574",
+          "price": 6899,
+          "gender": "Women",
+          "category": "Outdoor",
+          "description": "Durable outdoor shoe built for rough terrain.",
+          "image": "https://images.unsplash.com/photo-1567709816966-a1f1d1af8a3f?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "active": true,
+          "quantity": 1
+        }
+      ],
+      "date": "5/21/2026",
+      "totalprice": 10198,
+      "id": "IBUlbXKDcOo"
+    },
+    {
+      "orderId": 1779377615915,
+      "ID": "IqBw4zV5HMk",
+      "user": "ajsal",
+      "items": [
+        {
+          "id": "10",
+          "name": "Reebok Runner X",
+          "price": 5299,
+          "gender": "Men",
+          "category": "Running",
+          "description": "Breathable running shoe with extra ankle support.",
+          "image": "https://images.unsplash.com/photo-1580977251970-221b2fa3f554?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "active": true,
+          "quantity": 1
+        }
+      ],
+      "date": "5/21/2026",
+      "totalprice": 5299,
+      "id": "iRsJGKfGt5I"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
