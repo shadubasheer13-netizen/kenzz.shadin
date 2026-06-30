@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kenzz.shadin/static/css/main.cd5e4663.css",
+    "main.js": "/kenzz.shadin/static/js/main.bc086025.js",
+    "static/js/453.0ff36b60.chunk.js": "/kenzz.shadin/static/js/453.0ff36b60.chunk.js",
+    "index.html": "/kenzz.shadin/index.html",
+    "main.cd5e4663.css.map": "/kenzz.shadin/static/css/main.cd5e4663.css.map",
+    "main.bc086025.js.map": "/kenzz.shadin/static/js/main.bc086025.js.map",
+    "453.0ff36b60.chunk.js.map": "/kenzz.shadin/static/js/453.0ff36b60.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cd5e4663.css",
+    "static/js/main.bc086025.js"
+  ]
+}
